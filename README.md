@@ -30,4 +30,4 @@ I study Finance, Fintech, and Wealth Management as a senior at the University of
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+www.linkedin.com/in/prishaa-kumar

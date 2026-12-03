@@ -11,7 +11,17 @@
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 I study Finance, Fintech, and Wealth Management as a senior at the University of Delaware. I enjoy tax planning, working with clients, and being creative in the workplace. My goal is to be in a job, where I use data to help build optimal investment portfolios for my clients based off their tax brackets, and personal goals. 
 
+## My skills
 
+<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
+
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 5 |
+| Python | 3 |
+| Data visualization | 3 |
+| Machine learning | 2 |
+| Presenting to a team | 5 |
 
 ## My projects
 
